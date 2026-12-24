@@ -1,0 +1,7 @@
+Copia aquí tus fotos (JPG o PNG) con estos nombres y luego ejecuta:  npm run fotos
+
+  paul-avatar.jpg                      retrato de Paul (vertical)
+  recuerdo-01.jpg  ...  recuerdo-10.jpg   las 10 galaxias (horizontales)
+  mision-01.jpg  mision-02.jpg  mision-03.jpg   misiones de la ficha
+
+Las fotos HEIC del iPhone hay que exportarlas antes como JPG.

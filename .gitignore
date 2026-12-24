@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.vercel
+*.tsbuildinfo
+.env*
+.DS_Store
+fotos-originales/*
+!fotos-originales/LEEME.txt
